@@ -1,0 +1,222 @@
+document.addEventListener("DOMContentLoaded", () => {
+
+    const links = document.querySelectorAll(".link");
+    links.forEach((link) => {
+        link.addEventListener("mouseup", (e) => {
+            if (link.getAttribute("new") == "false" && e.button === 0) {
+                window.open(link.getAttribute("link"), "_self");
+            } else if (e.button == 2) {
+                return;
+            } else {
+                window.open(link.getAttribute("link"), "_blank");
+            }
+        })
+    })
+
+
+
+
+
+    const t1 = gsap.timeline();
+    const t2 = gsap.timeline();
+    const t3 = gsap.timeline({
+        scrollTrigger: {
+            trigger: "#connect-to-me-wrapper",
+            start: "top 50%",
+            end: "top -60%",
+            // markers: true
+        }
+    });
+
+    t1.from("#me", {
+        opacity: 0,
+        y: 50,
+        duration: .5,
+    })
+
+    t1.from(".gsap-1", {
+        opacity: 0,
+        y: 50,
+        duration: .5,
+        stagger: .2
+    })
+
+    t2.from("#hero", {
+        opacity: 0,
+        duration: 1
+    })
+    t2.from("#cv-btn", {
+        opacity: 0,
+        y: 50,
+        duration: .5
+    })
+    t2.from("#hero .social-media-icon", {
+        opacity: 0,
+        y: 50,
+        duration: .5,
+        stagger: .2
+    })
+
+    gsap.from("#skills-wrapper li", {
+        opacity: 0,
+        y: 100,
+        duration: .5,
+        stagger: .2,
+
+        scrollTrigger: {
+            trigger: "#skills-wrapper",
+            start: "top 90%",
+            // end: "top 50%",
+            // scrub: 2,
+            // markers: true
+        }
+    })
+    gsap.from("#languages-wrapper .language", {
+        opacity: 0,
+        y: 50,
+        duration: .5,
+        stagger: .2,
+
+        scrollTrigger: {
+            trigger: "#languages-wrapper",
+            start: "top 90%",
+            end: "top 80%",
+            scrub: 2,
+            // markers: true
+        }
+    })
+
+    gsap.from("#timeline-wrapper .timeline-event", {
+        opacity: 0,
+        duration: .5,
+        stagger: .3,
+        scrollTrigger: {
+            trigger: "#timeline",
+            start: "top 50%",
+            end: "top -60%",
+            scrub: 2,
+            // markers: true
+        }
+    })
+
+    t3.from("#connect-to-me-method", {
+        opacity: 0,
+        y: 50,
+        duration: .25,
+        stagger: .2,
+    })
+    t3.from("#connect-to-me-method-languages .language", {
+        opacity: 0,
+        y: 20,
+        duration: .15,
+        stagger: .1,
+    })
+    t3.from("#connect-to-me-wrapper .social-media-icon", {
+        opacity: 0,
+        y: 20,
+        duration: .15,
+        stagger: .1,
+    })
+
+    // const totalScroll = document.body.scrollHeight - window.innerHeight;
+    // gsap.set(".v-line-meter", {
+    //     yPercent: -100
+    // })
+    gsap.set(".v-line-meter", {
+        yPercent: -100 // start hidden (off the top)
+    });
+
+    gsap.to(".v-line-meter", {
+        yPercent: 0, // move to full view
+        ease: "none",
+        scrollTrigger: {
+            trigger: "#timeline",     // Replace with specific section selector if needed
+            start: "top 10%",
+            end: "bottom 70%",
+            scrub: true
+            // markers: true           // Remove in production
+        }
+    });
+
+    document.querySelectorAll(".section").forEach((section, idx) => {
+        console.log(section);
+        gsap.from(section, {
+            trigger: section,
+            // opacity: 0,
+            // y: 50,
+            scrollTrigger: {
+                trigger: section,
+                start: "top 50%",
+                end: "bottom 50%",
+                onEnter: () => setActiveLink(idx),
+                onComplete: () => console.log("leave"),
+                onEnterBack: () => setActiveLink(idx),
+                onLeaveBack: () => setActiveLink(-1),
+                scrub: true
+                // markers: true
+            }
+        })
+    })
+
+    // gsap.from(".project", {
+    //     y: 50,
+    //     opacity: 0,
+    //     duration: .5,
+    //     stagger: .2,
+    //     scrollTrigger: {
+    //         trigger: "#projects",
+    //         start: "top 60%",
+    //         // end: "top 50%",
+    //         // scrub: 2,
+    //         // markers: true
+    //     }
+    // })
+
+
+
+})
+
+
+
+const navLinks = document.querySelectorAll(".nav-link");
+
+function setActiveLink(index) {
+    console.log(index);
+  navLinks.forEach(link => link.classList.remove("active"));
+  navLinks[index].classList.add("active");
+}
+
+
+
+
+
+
+
+// Initialize Lenis
+const lenis = new Lenis({
+    gestureTarget: document.querySelector('[data-lenis-container]') || window,
+    autoRaf: true,
+    duration: 1.5
+});
+
+const swiper = new Swiper('.project-imgs', {
+  // Optional parameters
+  direction: 'horizontal',
+  loop: false,
+
+//   // If we need pagination
+//   pagination: {
+//     el: '.swiper-pagination',
+//   },
+
+  // Navigation arrows
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+
+  // And if we need scrollbar
+  scrollbar: {
+    el: '.swiper-scrollbar',
+  },
+});

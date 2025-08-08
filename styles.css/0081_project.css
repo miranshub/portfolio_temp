@@ -1,0 +1,118 @@
+.project {
+    position: relative;
+    padding: 1rem;
+    display: grid;
+    grid-template-rows: repeat(2, 100%);
+    gap: 1rem;
+    background-color: var(--cb-clr);
+    /* opacity: 0; */
+    /* transform: translateY(50px) scale(0.5); */
+}
+.js-hidden {
+    opacity: 0;
+    transform: translateY(50px) scale(0.5);
+}
+
+.project ul,
+.project p {
+    font-size: var(--f-size-f2);
+    color: var(--f-clr-2);
+}
+
+.project>* {
+    height: 100%;
+    width: 100%;
+    line-height: 1.2em;
+    overflow-y: hidden;
+}
+
+.project>.project-left>p {
+    display: none;
+}
+
+
+.project>.project-right {
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.project-imgs {
+    border: 1px solid var(--f-clr-2);
+    border-radius: 1rem;
+    
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+}
+
+.project-imgs .swiper-btn {
+    display: inline-block;
+    min-width: initial;
+    height: var(--f-size-f2);
+    width: var(--f-size-f2);
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 50%;
+}
+.project-imgs .swiper-btn::after {
+    position: absolute;
+    font-size: var(--f-size-f2);
+    height: 100%;
+    width: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(50%, 50%);
+    border: 1px solid red;
+}
+.project-imgs .swiper-button-prev {
+    left: .5rem;
+    border: 1px solid red;
+}
+.project-imgs .swiper-button-next {
+    right: .5rem;
+    border: 1px solid red;
+}
+
+.project-imgs>* {
+    display: inline-block;
+    height: 100%;
+    min-width: 100%;
+    scroll-snap-align: center;
+}
+
+.project>.project-right>ul {
+    padding-left: 1rem;
+}
+
+
+
+.span-2 {
+    display: grid;
+    grid-template-rows: repeat(1, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+    gap: .5rem;
+    filter: brightness(var(--card-brightness));
+    box-shadow: 25px 25px 45px var(--cbs-clr);
+
+}
+
+.span-2>* {
+    overflow-y: scroll;
+    height: calc(100% - 4rem);
+}
+
+.span-2>* ::-webkit-scrollbar {
+    display: initial;
+}
+
+.span-2>.project-left>p {
+    display: initial;
+}
+
+.span-2>.project-left>ul {
+    display: none;
+}
