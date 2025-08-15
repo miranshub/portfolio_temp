@@ -285,6 +285,8 @@ input[type="radio"] {
     /* color: var(--cf-clr); */
     font-weight: 500;
     background-color: var(--cb-clr);
+    padding: 1rem 0 0 0;
+    line-height: 1em;
 }
 
 .feedback p {
