@@ -98,7 +98,7 @@ h4 {
     padding-bottom: 1rem;
     overflow-wrap: anywhere;
     text-transform: capitalize;
-    position: sticky;
+    /* position: sticky; */
     top: 0;
     background-color: var(--cb-clr);
 }

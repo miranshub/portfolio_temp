@@ -35,8 +35,8 @@
     font-size: var(--f-size-f2);
     background-color: var(--cb-clr);
 }
-.timeline-event h3 {
-    font-size: var(--f-size-f1);
+.timeline-event h4 {
+    /* font-size: var(--f-size-f1); */
     line-height: 1.25em;
 }
 .timeline-event p {

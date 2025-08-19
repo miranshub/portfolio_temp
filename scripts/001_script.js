@@ -80,11 +80,36 @@ document.addEventListener("DOMContentLoaded", () => {
         scrollTrigger: {
             trigger: "#languages-wrapper",
             start: "top 90%",
-            end: "top 80%",
+            end: "top 85%",
             scrub: 2,
             // markers: true
         }
     })
+    gsap.from("#special-skills-wrapper .special-skill", {
+        opacity: 0,
+        y: 50,
+        duration: .5,
+        stagger: .2,
+
+        scrollTrigger: {
+            trigger: "#special-skills-wrapper",
+            start: "top 90%",
+            end: "top 85%",
+            scrub: 2,
+            // markers: true
+        }
+    })
+    document.querySelectorAll(".timeline-event").forEach((el) => {
+        ScrollTrigger.create({
+            trigger: el,
+            start: "top 70%", // fires when the element enters 80% of viewport
+            once: true, // run only once
+            onEnter: () => {
+                typer(el); // call your function
+            }
+        });
+    });
+
 
     gsap.from("#timeline-wrapper .timeline-event", {
         opacity: 0,
@@ -93,7 +118,7 @@ document.addEventListener("DOMContentLoaded", () => {
         scrollTrigger: {
             trigger: "#timeline",
             start: "top 50%",
-            end: "top -60%",
+            end: "top -80%",
             scrub: 2,
             // markers: true
         }
@@ -139,7 +164,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     document.querySelectorAll(".section").forEach((section, idx) => {
-        console.log(section);
+        // console.log(section);
         gsap.from(section, {
             trigger: section,
             // opacity: 0,
@@ -149,7 +174,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 start: "top 50%",
                 end: "bottom 50%",
                 onEnter: () => setActiveLink(idx),
-                onComplete: () => console.log("leave"),
+                // onComplete: () => console.log("leave"),
                 onEnterBack: () => setActiveLink(idx),
                 onLeaveBack: () => setActiveLink(-1),
                 scrub: true
@@ -181,9 +206,9 @@ document.addEventListener("DOMContentLoaded", () => {
 const navLinks = document.querySelectorAll(".nav-link");
 
 function setActiveLink(index) {
-    console.log(index);
-  navLinks.forEach(link => link.classList.remove("active"));
-  navLinks[index].classList.add("active");
+    // console.log(index);
+    navLinks.forEach(link => link.classList.remove("active"));
+    navLinks[index].classList.add("active");
 }
 
 
@@ -199,24 +224,18 @@ const lenis = new Lenis({
     duration: 1.5
 });
 
-const swiper = new Swiper('.project-imgs', {
-  // Optional parameters
-  direction: 'horizontal',
-  loop: false,
 
-//   // If we need pagination
-//   pagination: {
-//     el: '.swiper-pagination',
-//   },
 
-  // Navigation arrows
-  navigation: {
-    nextEl: '.swiper-button-next',
-    prevEl: '.swiper-button-prev',
-  },
+function typer(el) {
+    if (el.getAttribute('typed')) return; // prevent re-typing
 
-  // And if we need scrollbar
-  scrollbar: {
-    el: '.swiper-scrollbar',
-  },
-});
+    let html = el.innerHTML;
+    el.innerHTML = ""; // clear it first
+    el.setAttribute('typed', 'true'); // mark as typed
+    new Typed(el, {
+        strings: [html],
+        typeSpeed: 5,
+        showCursor: false,
+        contentType: 'html' // important if spans are inside
+    });
+}

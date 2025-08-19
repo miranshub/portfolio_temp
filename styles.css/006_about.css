@@ -17,6 +17,7 @@
 #about-wrapper > :nth-child(2) {
     width: 100%;
 }
+#about-wrapper > :nth-child(2) > #special-skills-wrapper,
 #about-wrapper > :nth-child(2) > #languages-wrapper {
     width: 100%;
     display: flex;
@@ -25,6 +26,7 @@
     align-items: center;
     gap: 1rem;
 }
+.special-skill,
 .language {
     padding: .1rem 1rem;
     font-size: var(--f-size-f2);
@@ -37,11 +39,13 @@
     position: relative;
     overflow: hidden;
 }
+.special-skill:hover,
 .language:hover {
     background-color: var(--s-clr);
 }
 
 
+.special-skill-meter,
 .language-meter {
     border: 1px solid var(--border-clr);
     position: absolute;
@@ -51,6 +55,7 @@
     width: 100%;
     overflow: hidden;
 }
+.special-skill-meter::before,
 .language-meter::before {
     content:"";
     width: attr(val %, 0%);
@@ -114,7 +119,7 @@
     background-color: var(--btn-b-clr);
     color: var(--btn-f-clr);
     border-radius: 1rem;
-    padding: 0.5rem !important;
+    padding: 1rem !important;
 }
 .show-skill .skill-1 {
     font-weight: 500;

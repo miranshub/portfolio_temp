@@ -184,16 +184,16 @@ header>a[id="me"] {
         display: initial;
     }
     
-    header>a[class="nav-link nav-link-n-imp"] {
+    .nav-link-n-imp {
         display: none;
     }
-
+    
 }
 
 @media (min-width: 1024px) {
-
-    header>a[class="nav-link nav-link-n-imp"] {
+    
+    .nav-link-n-imp {
         display: initial;
     }
-
+    
 }

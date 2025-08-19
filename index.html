@@ -86,7 +86,7 @@
                     I am <span id="hero-name">MIRAN</span>,
                     <br>
                     a passionate <br>
-                    <span>Software Developer</span>
+                    <span id="hero-desc"></span>
                 </p>
                 <button type="button" class="btn" id="cv-btn">download CV</button>
                 <div class="social-media-icons">
@@ -156,7 +156,7 @@
                     My eagerness to learn has led me to explore technologies across electronics, computer science, and
                     mechanical engineering.
                 </p>
-                <div id="languages">
+                <div id="languages-skills">
                     <h3>languages</h3>
                     <div id="languages-wrapper">
                         <span class="language"><span class="language-meter" val="100"></span>C</span>
@@ -172,13 +172,13 @@
                     </div>
                     <br>
                     <h3>Special Skills</h3>
-                    <div id="languages-wrapper">
-                        <span class="language"><span class="language-meter" val="40"></span>Rubik's Cube</span>
-                        <span class="language"><span class="language-meter" val="40"></span>Tower of Hanoi</span>
-                        <span class="language"><span class="language-meter" val="70"></span>Sudoku</span>
-                        <span class="language"><span class="language-meter" val="40"></span>Chess</span>
-                        <span class="language"><span class="language-meter" val="90"></span>Nonogram</span>
-                        <span class="language"><span class="language-meter" val="20"></span>Piano</span>
+                    <div id="special-skills-wrapper">
+                        <span class="special-skill"><span class="special-skill-meter" val="40"></span>Rubik's Cube</span>
+                        <span class="special-skill"><span class="special-skill-meter" val="40"></span>Tower of Hanoi</span>
+                        <span class="special-skill"><span class="special-skill-meter" val="70"></span>Sudoku</span>
+                        <span class="special-skill"><span class="special-skill-meter" val="40"></span>Chess</span>
+                        <span class="special-skill"><span class="special-skill-meter" val="90"></span>Nonogram</span>
+                        <span class="special-skill"><span class="special-skill-meter" val="20"></span>Piano</span>
                     </div>
                 </div>
                 <div id="skills">
@@ -213,7 +213,7 @@
             <h2>Timeline</h2>
             <section id="timeline-wrapper" class="mini-section">
                 <span class="v-line"><span class="v-line-meter"></span></span>
-                <div class="timeline-event hide-event">
+                <div class="timeline-event timeline-right-event">
                     <h4><span class="p-clr">Electronics</span> and <span class="p-clr">Instrumentation
                             Engineering</span> (2021-2025)</h4>
                     <p>From <span class="p-clr link" link="https://www.ticollege.ac.in/">Techno Main Salt Lake</span>, I
@@ -221,31 +221,31 @@
                     <span class="arrow"></span>
                     <span class="circle"></span>
                 </div>
-                <div class="timeline-event hide-event timeline-left-event">
+                <div class="timeline-event timeline-left-event">
                     <h4>JUNO 2023</h4>
                     <p>paragraph</p>
                     <span class="arrow"></span>
                     <span class="circle"></span>
                 </div>
-                <div class="timeline-event hide-event timeline-left-event">
+                <div class="timeline-event timeline-left-event">
                     <h4>Intra 2023</h4>
                     <p>paragraph</p>
                     <span class="arrow"></span>
                     <span class="circle"></span>
                 </div>
-                <div class="timeline-event hide-event timeline-left-event">
+                <div class="timeline-event timeline-left-event">
                     <h4>Google Cloud Practioner 2022</h4>
                     <p>paragraph</p>
                     <span class="arrow"></span>
                     <span class="circle"></span>
                 </div>
-                <div class="timeline-event hide-event timeline-left-event">
+                <div class="timeline-event timeline-left-event">
                     <h4>Freshers Chess 2021</h4>
                     <p>paragraph</p>
                     <span class="arrow"></span>
                     <span class="circle"></span>
                 </div>
-                <div class="timeline-event hide-event timeline-right-event">
+                <div class="timeline-event timeline-right-event">
                     <h4>Higher Secondary Examination (2020)</h4>
                     <p>From Shree Jain Vidyalaya, I did completed my higher secondary sechooling, and obtained a total
                         of 74% aggregate in higher Sceondary Schooling Examination under West Bengal Counsil of Higher
@@ -253,7 +253,7 @@
                     <span class="arrow"></span>
                     <span class="circle"></span>
                 </div>
-                <div class="timeline-event hide-event timeline-right-event">
+                <div class="timeline-event timeline-right-event">
                     <h4>Secondary Examination (2018)</h4>
                     <p>From Momin High School, I did completed my secondary sechooling, and obtained a total of 79%
                         aggregate in Sceondary Schooling Examination under West Bengal Board of Secondary Education</p>
@@ -1595,7 +1595,11 @@
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+
     <script src="./scripts/001_script.js"></script>
+    <script src="./scripts/001_hero.js"></script>
     <script src="./scripts/002_header.js"></script>
     <script src="./scripts/006_about.js"></script>
     <script src="./scripts/007_timeline.js"></script>

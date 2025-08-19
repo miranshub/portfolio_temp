@@ -110,7 +110,8 @@
     }
 
     .hero-intro {
-        width: initial;
+        width: 450px;
+        /* max-width: 500px; */
     }
     
     .hero-himself {
