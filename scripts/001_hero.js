@@ -10,5 +10,8 @@ var typed = new Typed('#hero-desc', {
       backDelay: 1000,
       backSpeed: 15,
       shuffle: false,
-      loop: true
+      loop: true,
+      onStringTyped: () => {
+        ScrollTrigger.refresh();
+      }
     });

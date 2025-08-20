@@ -1,59 +1,39 @@
-#achievements-wrapper{
-    min-height: initial;
-    position: relative;
-    display: grid;
-    justify-content: center;
-    align-items: start;
-    grid-template-columns: repeat(2, minmax(140px, 1fr));
-    gap: 1rem;
-    padding-bottom: 4rem;
-    max-width: 1200px;
+#achievements {
+    overflow-x: hidden;
 }
 
-@media (min-width: 600px) {
-    #achievements-wrapper {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-@media (min-width: 768px) {
-    #achievements-wrapper {
-        grid-template-columns: repeat(4, 1fr);
-    }
-}
-@media (min-width: 1024px) {
-    #achievements-wrapper {
-        grid-template-columns: repeat(5, 1fr);
-    }
-}
-@media (min-width: 1440px) {
-    #achievements-wrapper {
-        grid-template-columns: repeat(6, 1fr);
-    }
+#achievements-wrapper {
+    /* border: 1px solid green; */
+    min-height: initial;
+    width: max-content;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    /* overflow-x: auto; */
+    flex-wrap: nowrap;
+    /* white-space: nowrap; */
+    
+    will-change: transform;
 }
 
 .achievement {
-    aspect-ratio: 3/4;
+    height: 250px;
+    width: 400px;
     display: inline-block;
-    border: 1px solid var(--border-clr);
+    border: 1px solid gainsboro;
+    /* flex: 0 0 auto; */
+    flex-shrink: 0;
     border-radius: 1rem;
-    overflow: hidden;
-}
-.span-2 {
-    grid-column: span 2;
-    grid-row-start: auto;
-    grid-row: span 2;
-}
-.col-end {
-    grid-column-start: -3;
-    grid-column-end: -1;
 }
 
-#achievements-btns {
-    font-size: var(--f-size-f2);
-    text-wrap: wrap;
-    position: absolute;
-    bottom: 0;
-    place-self: center;
-    display: flex;
-    gap: 1rem;
+.achv-horizontal {
+    position: fixed;
+    bottom: 1rem;
+    display: inline-block;
+    width: 100%;
+    height: 4px;
+
+    border: 1px solid white;
+    background: linear-gradient(to right, #000, #fff, #000, #fff, #000, #fff, #000, #fff, #000, #fff);
 }

@@ -236,6 +236,9 @@ function typer(el) {
         strings: [html],
         typeSpeed: 5,
         showCursor: false,
-        contentType: 'html' // important if spans are inside
+        contentType: 'html', // important if spans are inside
+        onStringTyped: () => {
+            ScrollTrigger.refresh();
+        }
     });
 }
