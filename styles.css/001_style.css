@@ -10,6 +10,7 @@
     --f-size-f0: 18px;
     --f-size-f1: 16px;
     --f-size-f2: 12px;
+    --f-size-f3: 12px;
     
     --gap-1: .5rem;
     --gap-hero: 3rem;
@@ -100,7 +101,7 @@ h4 {
     text-transform: capitalize;
     /* position: sticky; */
     top: 0;
-    background-color: var(--cb-clr);
+    /* background-color: var(--cb-clr); */
 }
 h3[id="title"] {
     text-transform: initial;

@@ -1,80 +1,54 @@
 .achievement {
-    position: relative;
-    padding: 1rem;
-    display: grid;
-    grid-template-rows: repeat(2, 100%);
-    gap: 1rem;
+    min-height: 250px;
+    min-width: 300px;
+    max-width: 400px;
+    display: inline-block;
+    border: 1px solid gainsboro;
+    padding: 1.5rem 2rem;
     background-color: var(--cb-clr);
+    border-radius: 1rem;
+    overflow: hidden;
 }
 
-.js-hidden {
-    opacity: 0;
-    transform: translateY(50px) scale(0.5);
+.achievement h4 {
+    /* border: 1px solid red; */
+    line-height: 1em;
+    padding: 0;
 }
 
-.achievement ul,
+.achievement span {
+    /* border: 1px solid red; */
+    font-size: var(--f-size-f3);
+    padding: 0.2rem .3rem;
+    color: var(--btn-f-clr);
+    background-color: var(--btn-b-clr);
+    border: 1px solid var(--border-clr);
+    margin-right: .5em;
+    border-radius: .5em;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
 .achievement p {
     font-size: var(--f-size-f2);
-    color: var(--f-clr-2);
-}
-
-.achievement > * {
-    height: 100%;
-    width: 100%;
     line-height: 1.2em;
-    overflow-y: hidden;
+    margin-top: .8em;
 }
 
-.achievement > .achievement-left > p {
-    display: none;
-}
-
-
-.achievement > .achievement-right {
-    display: grid;
-    grid-template-rows: repeat(2, 1fr);
-    gap: 1rem;
-}
-
-.achievement-imgs {
-    border: 1px solid var(--f-clr-2);
-    border-radius: 1rem;
-
-    position: relative;
+.achv-sec-nav-btns {
+    position: absolute;
+    left: 50%;
+    top: 90vh;
+    transform: translate(-50%, -200%);
     display: flex;
-    align-items: center;
-    overflow-x: scroll;
-    scroll-snap-type: x mandatory;
+    gap: 1rem;
+    /* border: 1px solid red; */
 }
 
-.achievement-imgs > * {
-    display: inline-block;
-    height: 100%;
-    min-width: 100%;
-    scroll-snap-align: center;
-}
-
-.achievement > .achievement-right > ul {
-    padding-left: 1rem;
-}
-
-
-
-.span-2 {
-    display: grid;
-    grid-template-rows: repeat(1, 1fr);
-    grid-template-columns: repeat(2, 1fr);
-    gap: .5rem;
-}
-
-.span-2 > * {
-    overflow-y: scroll;
-    height: calc(100% - 4rem);
-}
-
-.span-2 > .achievement-left > p {
-    display: initial;
-}
-.span-2 > .achievement-left > ul {
-    display: none;
+.achv-sec-nav-btn {
+    line-height: 1em;
+    padding: .8em 1em;
+    font-size: var(--f-size-f3);
 }

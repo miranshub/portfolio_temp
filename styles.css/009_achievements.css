@@ -12,21 +12,16 @@
     gap: 4rem;
     /* overflow-x: auto; */
     flex-wrap: nowrap;
+    left: 50vw;
     /* white-space: nowrap; */
     
     will-change: transform;
 }
 
 .achievement {
-    height: 250px;
-    width: 400px;
-    display: inline-block;
-    border: 1px solid gainsboro;
-    /* flex: 0 0 auto; */
     flex-shrink: 0;
-    border-radius: 1rem;
 }
-
+/* 
 .achv-horizontal {
     position: fixed;
     bottom: 1rem;
@@ -36,4 +31,4 @@
 
     border: 1px solid white;
     background: linear-gradient(to right, #000, #fff, #000, #fff, #000, #fff, #000, #fff, #000, #fff);
-}
+} */
