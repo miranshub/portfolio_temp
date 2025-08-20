@@ -1,9 +1,11 @@
 const races = document.querySelector("#achievements-wrapper");
+const race = document.querySelector(".achievement");
 
 const getScrollAmount = () => {
   let raceWidth = races.scrollWidth; // total content width
+  let racexWidth = race.scrollWidth; // total content width
   let viewportWidth = window.innerWidth;
-  return raceWidth - viewportWidth + 200; // how much we need to scroll horizontally
+  return raceWidth - viewportWidth + 200 + 3 * racexWidth; // how much we need to scroll horizontally
 };
 
 let tween = gsap.to(races, {
