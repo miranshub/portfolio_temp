@@ -54,7 +54,7 @@ headerEl.addEventListener('click', (e) => {
     const offset = fixedHeader ? -fixedHeader.offsetHeight : 0;
 
     lenis.scrollTo(target, {
-        offset,          // shift up by header height if needed
+        // offset,          // shift up by header height if needed
         duration: 1.1,
         easing: (t) => 1 - Math.pow(1 - t, 3) // easeOutCubic
     });
