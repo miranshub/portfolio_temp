@@ -23,7 +23,7 @@ document.addEventListener("mousedown", (e) => {
 themeBtns.forEach((themeBtn) => {
     themeBtn.addEventListener("click", () => {
         console.log("c");
-        if(document.documentElement.classList.contains("dark")) {
+        if (document.documentElement.classList.contains("dark")) {
             document.documentElement.classList.remove("dark");
             document.documentElement.removeAttribute("class");
         } else {
@@ -31,3 +31,43 @@ themeBtns.forEach((themeBtn) => {
         }
     })
 })
+// Ensure CSS native smooth scrolling is OFF (Lenis handles it)
+// document.documentElement.style.scrollBehavior = 'auto';
+
+// Event delegation on the header:
+const headerEl = document.querySelector('header');
+
+headerEl.addEventListener('click', (e) => {
+    const link = e.target.closest('a.nav-link[href^="#"]'); // only .nav-link with hash href
+    if (!link) return;
+
+    const href = link.getAttribute('href');
+    if (!href || href === '#') return; // ignore empty/top links
+
+    const target = document.querySelector(href);
+    if (!target) return;
+
+    e.preventDefault();
+
+    // optional: account for fixed header height
+    const fixedHeader = document.querySelector('header');
+    const offset = fixedHeader ? -fixedHeader.offsetHeight : 0;
+
+    lenis.scrollTo(target, {
+        offset,          // shift up by header height if needed
+        duration: 1.1,
+        easing: (t) => 1 - Math.pow(1 - t, 3) // easeOutCubic
+    });
+});
+
+
+const homeBtns = document.querySelectorAll('.to-home-btn');
+homeBtns.forEach(homeBtn => {
+    homeBtn.addEventListener('click', (e) => {
+        e.preventDefault(); // stop native anchor jump
+        lenis.scrollTo(0, {
+            duration: 1.1,
+            easing: (t) => 1 - Math.pow(1 - t, 3) // easeOutCubic
+        });
+    });
+});
