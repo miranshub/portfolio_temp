@@ -5,7 +5,7 @@
 
 .project {
     /* min-height: 350px; */
-    width: 380px;
+    width: 260px;
     padding: 1rem;
     border-radius: 1rem;
     border: 1px solid var(--f-clr);
@@ -14,17 +14,36 @@
     flex-direction: column;
 }
 
+@media (min-width: 600px) {
+    .project {
+        width: 400px;
+    }
+}
+
+@media (min-width: 768px) {
+    .project {
+        width: 300px;
+    }
+}
+@media (min-width: 1024px) {
+    .project {
+        width: 400px;
+    }
+}
+@media (min-width: 1440px) {
+    .project {
+        width: 360px;
+    }
+}
+
+
+
 .project h4 {
     /* font-weight: 600; */
     line-height: 1em;
     padding: 0;
+    margin-top: 1em;
     margin-bottom: .5em;
-}
-.project span,
-.project a {
-    color: var(--f-clr);
-    font-size: var(--f-size-f3);
-    /* margin-right: 1.5em; */
 }
 
 .project > div {
@@ -37,11 +56,13 @@
     
 }
 
-.proj-links {
-    /* border: 1px solid red; */
-    /* gap: initial !important; */
-    /* align-items: space-evenly !important; */
+.project span,
+.project a {
+    color: var(--f-clr);
+    font-size: var(--f-size-f3);
+    /* margin-right: 1.5em; */
 }
+
 .proj-links > * {
     flex-grow: 1;
 }
@@ -78,46 +99,23 @@
     cursor: pointer;
     
 }
-.proj-desc-dems {
-    /* border: 1px solid red; */
-    margin-top: 1rem;
-    margin-bottom: 0 !important;
-    display: flex !important;
-    align-items: stretch !important;
-    flex-wrap: nowrap !important;
-    white-space: nowrap;
-    overflow: hidden;
-}
 
-.proj-desc-dems > * {
-    display: inline-block !important;
-    max-width: 80%;
-    min-width: 60%;
-    /* margin-right: 1rem; */
-    margin-bottom: 0 !important;
-    /* border: 1px solid red; */
-    font-size: var(--f-size-f2);
-    border-radius: .5em;
-    white-space: wrap;
-    /* max-height: 200px !important; */
-    overflow: hidden;
-}
+
 
 .project p {
     font-size: var(--f-size-f2);
     color: var(--f-clr);
     line-height: 1.2em;
+    overflow: hidden;
     font-weight: 300;
     max-height: 100px;
-    /* height: 100%; */
-    border: 1px solid var(--f-clr);
+    /* border: 1px solid red; */
     border-radius: .5em;
     padding: .5em;
-    text-wrap: wrap;
-    flex: 1;
+    margin-top: .5rem;
 }
 .proj-desc-full{
-    max-height: initial !important;
+    max-height: 160px !important;
 }
 
 .project .proj-desc-btn {
@@ -133,9 +131,19 @@
     background-color: var(--b-clr);
 }
 
-.proj-demo {
-    display: inline;
+.proj-dems-wrapper {
+    overflow: hidden;
+    margin-bottom: 1rem;
     border: 1px solid var(--f-clr);
-    /* height: 100% !important; */
-    /* width: 100%; */
+    height: 160px !important;
+    border-radius: 1rem;
+    position: relative;
+}
+
+.proj-dems {
+    /* display: initial !important; */
+}
+
+.proj-demo {
+    /* border: 1px solid red; */
 }
