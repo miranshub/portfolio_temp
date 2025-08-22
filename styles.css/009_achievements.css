@@ -32,3 +32,8 @@
     border: 1px solid white;
     background: linear-gradient(to right, #000, #fff, #000, #fff, #000, #fff, #000, #fff, #000, #fff);
 } */
+
+
+#achievements.grabbing {
+  cursor: grabbing;
+}
