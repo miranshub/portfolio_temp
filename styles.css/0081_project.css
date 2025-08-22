@@ -5,6 +5,7 @@
 
 .project {
     /* min-height: 350px; */
+    height: min-content;
     width: 260px;
     padding: 1rem;
     border-radius: 1rem;
