@@ -71,21 +71,74 @@ document.addEventListener("DOMContentLoaded", () => {
             // markers: true
         }
     })
-    gsap.from("#languages-wrapper .language", {
+
+    let langs = document.querySelectorAll("#languages-wrapper .language");
+    langs.forEach((lang, idx) => {
+        if (idx % 2) {
+            lang.classList.add("lang-gsap-1");
+        } else {
+            lang.classList.add("lang-gsap-2");
+        }
+    })
+
+    gsap.from("#languages-wrapper .lang-gsap-1", {
+        scale: 0.8,
         opacity: 0,
-        y: 50,
+        y: -50,
         duration: .5,
-        stagger: .2,
+        stagger: .1,
 
         scrollTrigger: {
             trigger: "#languages-wrapper",
-            start: "top 90%",
-            end: "top 85%",
+            start: "top 80%",
+            end: "top 70%",
             scrub: 2,
             // markers: true
         }
     })
-    gsap.from("#special-skills-wrapper .special-skill", {
+    gsap.from("#languages-wrapper .lang-gsap-2", {
+        scale: 0.8,
+        opacity: 0,
+        y: 50,
+        duration: .5,
+        stagger: .1,
+
+        scrollTrigger: {
+            trigger: "#languages-wrapper",
+            start: "top 80%",
+            end: "top 70%",
+            scrub: 2,
+            // markers: true
+        }
+    })
+
+
+    let spSkills = document.querySelectorAll("#special-skills-wrapper .special-skill");
+    spSkills.forEach((spSkill, idx) => {
+        if (idx % 2) {
+            spSkill.classList.add("spSkill-gsap-1");
+        } else {
+            spSkill.classList.add("spSkill-gsap-2");
+        }
+    })
+
+    gsap.from("#special-skills-wrapper .spSkill-gsap-1", {
+        scale: 0.8,
+        opacity: 0,
+        y: -50,
+        duration: .5,
+        stagger: .1,
+
+        scrollTrigger: {
+            trigger: "#special-skills-wrapper",
+            start: "top 80%",
+            end: "top 70%",
+            scrub: 2,
+            // markers: true
+        }
+    })
+    gsap.from("#special-skills-wrapper .spSkill-gsap-2", {
+        scale: 0.8,
         opacity: 0,
         y: 50,
         duration: .5,
@@ -93,12 +146,55 @@ document.addEventListener("DOMContentLoaded", () => {
 
         scrollTrigger: {
             trigger: "#special-skills-wrapper",
-            start: "top 90%",
-            end: "top 85%",
+            start: "top 80%",
+            end: "top 70%",
             scrub: 2,
             // markers: true
         }
     })
+
+    let streaks = document.querySelectorAll("#streaks-wrapper .streak");
+    streaks.forEach((streak, idx) => {
+        if (idx % 2) {
+            streak.classList.add("streak-gsap-1");
+        } else {
+            streak.classList.add("streak-gsap-2");
+        }
+    })
+
+    gsap.from("#streaks-wrapper .streak-gsap-1", {
+        scale: 0.8,
+        opacity: 0,
+        y: -50,
+        duration: .5,
+        stagger: .1,
+
+        scrollTrigger: {
+            trigger: "#streaks-wrapper",
+            start: "top 80%",
+            end: "top 70%",
+            scrub: 2,
+            // markers: true
+        }
+    })
+    gsap.from("#streaks-wrapper .streak-gsap-2", {
+        scale: 0.8,
+        opacity: 0,
+        y: 50,
+        duration: .5,
+        stagger: .2,
+
+        scrollTrigger: {
+            trigger: "#streaks-wrapper",
+            start: "top 80%",
+            end: "top 70%",
+            scrub: 2,
+            // markers: true
+        }
+    })
+
+
+
     document.querySelectorAll(".timeline-event").forEach((el) => {
         ScrollTrigger.create({
             trigger: el,

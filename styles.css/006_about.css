@@ -17,8 +17,9 @@
 #about-wrapper > :nth-child(2) {
     width: 100%;
 }
+#about-wrapper > :nth-child(2) > #languages-wrapper,
 #about-wrapper > :nth-child(2) > #special-skills-wrapper,
-#about-wrapper > :nth-child(2) > #languages-wrapper {
+#about-wrapper > :nth-child(2) > #streaks-wrapper {
     width: 100%;
     display: flex;
     flex-wrap: wrap;
@@ -26,8 +27,9 @@
     align-items: center;
     gap: 1rem;
 }
+.language,
 .special-skill,
-.language {
+.streak {
     padding: .1rem 1rem;
     font-size: var(--f-size-f2);
     color: var(--btn-f-clr);
@@ -39,6 +41,19 @@
     position: relative;
     overflow: hidden;
 }
+.streak {
+    background-color: var(--b-clr);
+}
+.streak-len {
+    background-color: var(--btn-b-clr);
+    padding: .2em;
+    border-radius: .5em;
+}
+.streak:hover {
+    border-color: var(--btn-b-clr);
+}
+
+
 .special-skill:hover,
 .language:hover {
     background-color: var(--s-clr);
