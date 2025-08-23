@@ -234,7 +234,7 @@ input[type="radio"] {
 #feedbacks {
     /* border: 1px solid white; */
     max-height: 500px;
-    overflow: scroll;
+    overflow: hidden;
 }
 
 #feedbacks h3 {
@@ -243,37 +243,34 @@ input[type="radio"] {
     top: 0;
     background-color: var(--b-clr);
     z-index: 9;
+    margin-bottom: 2rem;
+}
+
+#feedbacks-wrapper-outer {
+    position: relative;
 }
 
 #feedbacks-wrapper {
     /* border: 1px solid red; */
-    display: grid;
-    justify-content: center;
-    align-items: start;
-    grid-template-columns: repeat(2, minmax(160px, 220px));
-    gap: 1rem;
+    /* display: grid; */
+    /* justify-content: center; */
+    /* align-items: start; */
+    /* grid-template-columns: repeat(2, minmax(160px, 1fr)); */
+    /* gap: 2rem; */
     padding-bottom: 4rem;
-    position: relative;
+    /* position: relative; */
 }
 
 
-@media (min-width: 768px) {
-    #feedbacks-wrapper {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-@media (min-width: 1440px) {
-    #feedbacks-wrapper {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
+
 
 .feedback {
     border: 1px solid var(--border-clr);
-    aspect-ratio: 4/5;
+    /* aspect-ratio: 4/5; */
     border-radius: 1rem;
-    overflow: scroll;
-    padding: 0 .75rem;
+    /* overflow: scroll; */
+    /* padding: 0 .75rem; */
+    padding: 1rem;
     background-color: var(--cb-clr);
 }
 
