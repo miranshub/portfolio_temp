@@ -202,7 +202,12 @@ document.addEventListener("DOMContentLoaded", () => {
             once: true, // run only once
             onEnter: () => {
                 typer(el); // call your function
-            }
+                gsap.fromTo(
+                    el.querySelector("p"),
+                    { opacity: 0 },
+                    { opacity: 1, delay: 1, duration: 1, ease: "power2.out" }
+                );
+            },
         });
     });
 
@@ -325,10 +330,12 @@ const lenis = new Lenis({
 function typer(el) {
     if (el.getAttribute('typed')) return; // prevent re-typing
 
-    let html = el.innerHTML;
-    el.innerHTML = ""; // clear it first
-    el.setAttribute('typed', 'true'); // mark as typed
-    new Typed(el, {
+    let elx = el.querySelector("h4");
+
+    let html = elx.innerHTML;
+    elx.innerHTML = ""; // clear it first
+    elx.setAttribute('typed', 'true'); // mark as typed
+    new Typed(elx, {
         strings: [html],
         typeSpeed: 5,
         showCursor: false,

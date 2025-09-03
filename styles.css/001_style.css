@@ -51,6 +51,8 @@ body {
     /* border: 1px solid green; */
     
     overflow: scroll;
+
+    user-select: none;
 }
 
 section, footer {

@@ -34,7 +34,7 @@ const hideAllEvent = () => {
 document.getElementById("timeline-wrapper").addEventListener("click", (e) => {
     e.stopPropagation();
     if(e.target.closest(".timeline-event")) {
-        console.log("lop");
+        // console.log("lop");
         return;
     }
     hideAllEvent();

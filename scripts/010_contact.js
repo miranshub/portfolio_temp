@@ -3,6 +3,17 @@ var feedbackSwiper = new Swiper("#feedbacks-wrapper-outer", {
     loop: true,
     grabCursor: true,
     slidesPerView: 2,
+    breakpoints: {
+        // when window width is <= 600px
+        1024: {
+            slidesPerView: 1,
+            spaceBetween: 16,
+        },
+        1280: {
+            slidesPerView: 2,
+            spaceBetween: 32,
+        }
+    },
     slidesPerGroup: 1,
     spaceBetween: 32,
     navigation: {
