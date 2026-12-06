@@ -18,6 +18,8 @@ timelineEvents.forEach((timelineEvent, idx) => {
         if(evt.target.closest(".circle") || evt.target.closest(".arrow")) return;
         if(timelineEvents[idx].classList.contains("hide-event")) {
             timelineEvents[idx].classList.remove("hide-event");
+        } else {
+            timelineEvents[idx].classList.add("hide-event");
         }
     })
 })

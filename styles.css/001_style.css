@@ -46,7 +46,7 @@ body {
     line-height: 2em;
     
     color: var(--f-clr);
-    background-color: var(--b-clr);
+    /* background-color: var(--b-clr); */
     
     /* border: 1px solid green; */
     

@@ -181,6 +181,7 @@ a:hover {
 .p-clr,
 .h-p-clr:hover,
 .link {
+    text-transform: lowercase;
     cursor: pointer;
 }
 

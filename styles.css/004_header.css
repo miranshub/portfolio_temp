@@ -148,6 +148,17 @@ header>a[id="me"] {
     cursor: pointer;
 }
 
+#to-home-fixed-btn {
+    position: fixed;
+    right: max(1.25rem, env(safe-area-inset-right));
+    bottom: max(1.25rem, env(safe-area-inset-bottom));
+    z-index: 999;
+
+    /* hidden by default, GSAP reveals it */
+    opacity: 0;
+    visibility: hidden;
+}
+
 
 
 

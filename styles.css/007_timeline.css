@@ -39,6 +39,26 @@
     /* font-size: var(--f-size-f1); */
     line-height: 1.25em;
 }
+.timeline-event-read-more,
+.timeline-event-read-less {
+    font-size: 1rem;
+    color: var(--f-clr-3);
+    text-decoration: underline;
+    
+}
+
+.timeline-event-read-more {
+    display: none;
+}
+
+.hide-event .timeline-event-read-more {
+    display: initial;
+}
+
+.hide-event .timeline-event-read-less {
+    display: none;
+}
+
 .timeline-event p {
     color: var(--f-clr-3);
     line-height: 1.15em;

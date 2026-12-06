@@ -88,8 +88,8 @@ input:focus {
 
 textarea::placeholder,
 input::placeholder {
-    font-size: var(--f-size-f3);
-    font-weight: 300;
+    font-size: var(--f-size-f2);
+    font-weight: 500;
     color: var(--f-clr-3);
 }
 
@@ -103,7 +103,8 @@ textarea {
 #contact-subject {
     color: var(--f-clr-3);
     background-color: var(--cb-clr);
-    font-size: var(--f-size-f1);
+    font-size: var(--f-size-f2);
+    font-weight: 500;
     border-radius: 1rem;
     padding: 0rem .75rem 0.5rem .75rem;
     margin-bottom: 1rem;
@@ -111,6 +112,7 @@ textarea {
 
 #rate-my-work {
     font-size: var(--f-size-f2);
+    font-weight: 500;
     padding: 0 1.25rem;
     display: flex;
     justify-content: start;

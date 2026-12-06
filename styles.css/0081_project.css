@@ -107,16 +107,17 @@
     font-size: var(--f-size-f2);
     color: var(--f-clr);
     line-height: 1.2em;
-    overflow: hidden;
+    /* overflow: hidden; */
     font-weight: 300;
-    max-height: 100px;
+    max-height: 150px;
     /* border: 1px solid red; */
     border-radius: .5em;
     padding: .5em;
     margin-top: .5rem;
+    overflow: scroll;
 }
 .proj-desc-full{
-    max-height: 160px !important;
+    max-height: 350px !important;
 }
 
 .project .proj-desc-btn {
@@ -145,6 +146,7 @@
     /* display: initial !important; */
 }
 
-.proj-demo {
-    /* border: 1px solid red; */
+
+.proj-demo img {
+    width: 100%;
 }

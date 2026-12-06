@@ -75,6 +75,9 @@
 #cv-btn {
     margin-top: 1rem;
 }
+#cv-btn a {
+    color: var(--f-clr);
+}
 
 
 @media (min-width: 375px) {

@@ -53,6 +53,36 @@
     --border-clr: hsla(240, 17%, 91%, 0.5);
 }
 
+.light-mode {
+    
+    --p-clr: hsl(241, 79%, 67%);
+    --s-clr: hsl(241, 59%, 49%);
+    --a-clr: hsl(241, 99%, 47%);
+    --skill-v-clr: hsl(120, 93%, 39%);
+    --ip-clr: hsl(241, 79%, 93%);
+    
+    --f-clr: hsl(240, 17%, 9%);
+    --f-clr-2: hsl(240, 17%, 19%);
+    --f-clr-3: hsl(240, 18%, 29%);
+    --if-clr: hsl(240, 17%, 91%);
+    --cf-clr: hsl(240, 17%, 91%);
+    --cf-clr-2: hsl(240, 17%, 81%);
+    --cf-clr-3: hsl(240, 17%, 71%);
+    --cif-clr: hsl(240, 17%, 9%);
+    
+    --b-clr: hsl(240, 37%, 97%);
+    --cb-clr: hsl(240, 37%, 87%);
+    --cbs-clr: hsl(240, 37%, 67%);
+    --card-brightness: 1.15;
+    --ib-clr: hsl(240, 33%, 3%);
+    --tb-clr: hsla(240, 37%, 97%, 0.25);
+    
+    --btn-f-clr: var(--if-clr);
+    --btn-b-clr: var(--p-clr);
+    
+    --border-clr: hsla(240, 17%, 9%, 0.5);
+}
+
 body {
     font-family: "Roboto", sans-serif;
     font-weight: 300;
@@ -106,3 +136,6 @@ body::-webkit-scrollbar {
 ::-webkit-scrollbar-button {
     display: none;
 }
+
+
+

@@ -71,3 +71,39 @@ homeBtns.forEach(homeBtn => {
         });
     });
 });
+
+
+
+
+
+
+const toHomeBtn = document.querySelector("#to-home-fixed-btn");
+
+if (toHomeBtn) {
+    gsap.set(toHomeBtn, { autoAlpha: 0, y: 20 });
+
+    ScrollTrigger.create({
+        trigger: "#hero",
+        start: "bottom 30%",   // hero's bottom edge reaches 30% from the top of the screen
+        end: "max",            // stays active to the very end of the page
+        onToggle: (self) => {
+            toHomeBtn.classList.toggle("is-visible", self.isActive);
+            gsap.to(toHomeBtn, {
+                autoAlpha: self.isActive ? 1 : 0,
+                y: self.isActive ? 0 : 20,
+                duration: 0.35,
+                ease: "power2.out",
+                overwrite: true
+            });
+        }
+    });
+
+    // Scroll back to top (uses Lenis if you've exposed it as `lenis`)
+    toHomeBtn.addEventListener("click", () => {
+        console.log("tohombtn")
+        if (window.lenis) window.lenis.scrollTo(0, { duration: 1.2 });
+        else window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    document.body.addEventListener('mousedown', () => {
+    })
+}
