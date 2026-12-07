@@ -1,0 +1,45 @@
+#projects-wrapper{
+    min-height: initial;
+    position: relative;
+    padding-bottom: 4rem;
+    max-width: 1200px;
+    /* display: flex; */
+    /* flex-wrap: wrap; */
+    /* gap: 1rem; */
+    /* border: 1px solid red; */
+    
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+/* 
+.projects-wrapper-inner{
+    width: 100%;
+    border: 1px solid white;
+} */
+#projects-btns {
+    font-size: var(--f-size-f2);
+    text-wrap: wrap;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    place-self: center;
+    display: flex;
+    gap: 1rem;
+}
+
+.swiper-pagination-bullet {
+    background: var(--f-clr) !important;
+    opacity: .5;
+}
+.swiper-pagination-bullet-active {
+    opacity: 1;
+    background: var(--p-clr) !important;
+}
+.swiper-button-next,
+.swiper-button-prev {
+  color: var(--p-clr) !important; /* Example: Sets the color to red */
+  scale: .5;
+}

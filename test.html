@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test</title>
+
+    <style>
+        :root {
+            --width: 100%;
+
+            --f-clr: #000;
+            --p-clr: #8edae6;
+            --f-clr-2: #202020;
+            --f-clr-3: #111;
+            --b-clr: #fff;
+
+
+
+            --f-clr: #080e0d;
+            --f-clr-t: #1b201f;
+            --p-clr: #44cfbd;
+            --f-clr-2: #2e3332;
+            --f-clr-3: #505755;
+            --b-clr: #f2faf9;
+            --b-clr-t: #dce2e1;
+            --b-clr-it: #1b201f;
+
+            --f-size-h1: 42px;
+            --f-size-h2: 38px;
+            --f-size-h3: 20px;
+            --f-size-h4: 20px;
+            --f-size-f0: 20px;
+            --f-size-f1: 16px;
+            --f-size-f2: 12px;
+
+            --gap-1: .2rem;
+            --gap-hero: 3rem;
+            --m-top: 0;
+        }
+
+        .dark {
+            --f-clr: #fff;
+            --p-clr: #8edae6;
+            --f-clr-2: #ddd;
+            --f-clr-3: #aaa;
+            --b-clr: #000;
+        }
+
+        .dark {
+            --f-clr: #fff;
+            --f-clr-t: #ffffff80;
+            --p-clr: #8edae6;
+            --f-clr-2: #ddd;
+            --f-clr-3: #aaa;
+            --b-clr: #000;
+            --b-clr-t: #00000080;
+            --b-clr-it: #ffffff80;
+        }
+
+
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            letter-spacing: 0.15em;
+            transition: all .3s ease;
+        }
+
+        *::-webkit-scrollbar {
+            display: none;
+        }
+
+        html {
+            min-height: 100vh;
+            width: 100vw;
+
+            color: var(--f-clr);
+            background-color: var(--b-clr);
+
+            /* border: 1px solid red; */
+        }
+
+        body {
+            width: 100%;
+            height: 100vh;
+
+            padding: 2rem;
+
+            /* border: 1px solid green; */
+
+            overflow: scroll;
+        }
+
+        section,
+        footer {
+            min-height: 100vh;
+            width: var(--width);
+
+            margin: 0 auto;
+
+            padding-top: var(--m-top);
+            position: relative;
+
+            /* border: 1px solid red; */
+        }
+
+
+        h1 {
+            font-size: var(--f-size-h1);
+        }
+
+        h2 {
+            font-size: var(--f-size-h2);
+        }
+
+        h3 {
+            font-size: var(--f-size-h3);
+        }
+
+        h4 {
+            font-size: var(--f-size-h4);
+        }
+
+        h3[id="title"] {
+            font-size: var(--f-size-f1);
+        }
+    </style>
+
+    <style>
+        /* Mobile landscape (320px and up) */
+        @media (min-width: 320px) {
+            body {
+                --width: 300px;
+            }
+        }
+
+        /* Mobile landscape (375px and up) */
+        @media (min-width: 375px) {
+            body {
+                --width: 350px;
+
+                --f-size-h1: 44px;
+                --f-size-h2: 38px;
+                --f-size-h3: 24px;
+                --f-size-h4: 24px;
+                --f-size-f0: 22px;
+                --f-size-f1: 18px;
+                --f-size-f2: 14px;
+            }
+
+            .hero-himself {
+                width: 50%;
+            }
+        }
+
+        /* Mobile landscape (400px and up) */
+        @media (min-width: 400px) {
+            body {
+                --width: 380px;
+
+                --f-size-h1: 46px;
+                --f-size-h2: 40px;
+                --f-size-h3: 26px;
+                --f-size-h4: 26px;
+                --f-size-f0: 24px;
+                --f-size-f1: 19px;
+                --f-size-f2: 15px;
+            }
+        }
+
+        /* Tablet portrait (600px and up) */
+        @media (min-width: 600px) {
+            body {
+                --width: 540px;
+
+                --f-size-h1: 52px;
+                --f-size-h2: 44px;
+                --f-size-h3: 30px;
+                --f-size-h4: 30px;
+                --f-size-f0: 28px;
+                --f-size-f1: 20px;
+                --f-size-f2: 16px;
+
+                --gap-1: .7rem;
+                --gap-hero: 1rem;
+                --m-top: calc(32px + var(--f-size-h4));
+            }
+
+            .hero-himself {
+                height: 260px;
+            }
+        }
+
+        /* Tablet landscape / small laptop (768px and up) */
+        @media (min-width: 768px) {
+            body {
+                --width: 720px;
+
+                --f-size-h1: 55px;
+                --f-size-h2: 50px;
+                --f-size-h3: 32px;
+                --f-size-h4: 32px;
+                --f-size-f0: 32px;
+                --f-size-f1: 21.5px;
+                --f-size-f2: 16px;
+
+                --gap-1: 1rem;
+                --gap-hero: 7rem;
+            }
+
+            .hero-himself {
+                height: 300px;
+            }
+        }
+
+        /* Medium desktop (1024px and up) */
+        @media (min-width: 1024px) {
+            body {
+                --width: 960px;
+
+                --f-size-h1: 60px;
+                --gap-hero: 10rem;
+            }
+
+            .hero-himself {
+                height: 400px;
+            }
+        }
+
+        /* Large desktop (1280px and up) */
+        @media (min-width: 1280px) {
+            body {
+                --width: 1140px;
+                --gap-hero: 17rem;
+            }
+
+            .hero-himself {
+                height: 420px;
+            }
+        }
+
+        /* Extra-large screens (1440px and up) */
+        @media (min-width: 1440px) {
+            body {
+                --width: 1400px;
+                --gap-hero: 20rem;
+            }
+
+            .hero-himself {
+                height: 470px;
+            }
+        }
+
+        a {
+            text-transform: capitalize;
+            text-decoration: none;
+            color: var(--f-clr-3);
+        }
+
+        a:hover {
+            color: var(--f-clr);
+        }
+
+        .btn {
+            background-color: transparent;
+            color: var(--f-clr-3);
+            border: 1px solid var(--f-clr-3);
+            padding: .2rem .5rem;
+            border-radius: .5rem;
+            /* width: min-content; */
+            display: grid;
+            place-content: center;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            border-color: var(--f-clr);
+            color: var(--f-clr);
+        }
+
+        .logo {
+            display: inline-block;
+            width: var(--f-size-f2);
+            aspect-ratio: 1;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <div>
+        <h1>H1</h1>
+        <h2>H2</h2>
+        <h3>H3</h3>
+        <h4>H4</h4>
+        <h5>H5</h5>
+        <h6>H6</h6>
+    </div>
+
+    <br>
+    <br>
+
+    <div>
+        <p class="f">ParaGraph</p>
+        <p class="f">ParaGraph</p>
+        <p class="f">ParaGraph</p>
+    </div>
+
+    <br>
+    <br>
+
+    <div>
+        <p class="s" s="10">ParaGraph->10px</p>
+        <p class="s" s="12">ParaGraph->12px</p>
+        <p class="s" s="14">ParaGraph->14px</p>
+        <p class="s" s="16">ParaGraph->16px</p>
+        <p class="s" s="18">ParaGraph->18px</p>
+        <p class="s" s="20">ParaGraph->20px</p>
+        <p class="s" s="22">ParaGraph->22px</p>
+        <p class="s" s="24">ParaGraph->24px</p>
+        <p class="s" s="26">ParaGraph->26px</p>
+        <p class="s" s="30">ParaGraph->30px</p>
+        <p class="s" s="32">ParaGraph->32px</p>
+        <p class="s" s="34">ParaGraph->34px</p>
+        <p class="s" s="36">ParaGraph->36px</p>
+        <p class="s" s="40">ParaGraph->40px</p>
+        <p class="s" s="45">ParaGraph->45px</p>
+        <p class="s" s="50">ParaGraph->50px</p>
+        <p class="s" s="60">ParaGraph->60px</p>
+    </div>
+
+    <script>
+        const ss = document.querySelectorAll(".s");
+        ss.forEach((s) => {
+            s.style.fontSize = `${s.getAttribute('s')}px`;
+        })
+        const ff = document.querySelectorAll(".f");
+        ff.forEach((f, idx) => {
+            f.style.fontSize = `var(--f-size-f${idx})`;
+        })
+    </script>
+
+
+    <style>
+        #d {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            font-size: 2rem;
+        }
+    </style>
+
+    <script>
+        const f = () => {
+            const pdt = d.innerText;
+            const hw = `(h: ${(document.body.offsetHeight)}, w: ${(document.body.offsetWidth)})`;
+            if (pdt == hw) return;
+            d.innerText = hw;
+        }
+        const e = document.createElement("span");
+        e.setAttribute("id", "d");
+        document.documentElement.appendChild(e);
+        const d = document.getElementById("d");
+        f();
+
+        setInterval(f, 1000);
+
+
+    </script>
+</body>
+
+</html>

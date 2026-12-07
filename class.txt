@@ -1,0 +1,233 @@
+html [dark]
+    head
+    body
+        header [hide-menu]
+            span#me
+                a#my-logo [logo]
+                a
+                    h3#title
+            a [nav-link] [gsap-1]
+            a [nav-link] [nav-link-n-imp] [gsap-1]
+            a [nav-link] [gsap-1]
+            a [nav-link] [nav-link-n-imp] [gsap-1]
+            a [nav-link] [gsap-1]
+            a [nav-link] [theme-btn] [nav-theme-btn] [gsap-1]
+                svg [theme-light] [svg-icon-container]
+                    path
+                svg [theme-dark] [svg-icon-container]
+                    path
+        span [btns]
+            span [theme-btn]
+                svg [theme-light] [svg-icon-container]
+                    path
+                svg [theme-dark] [svg-icon-container]
+                    path
+            span#menu-btn
+                svg [svg-icon-container]
+                    path
+        main
+            section#hero [hero]
+                div [hero-intro]
+                    p
+                        br
+                        span#hero-name
+                        br
+                        br
+                        span
+                    button#cv-btn [btn]
+                    div [social-media-icons]
+                        span#icon-linkedin [social-media-icon]
+                            svg
+                                path [i-path-fill]
+                        span [social-media-icon]
+                            svg
+                                path [i-path-fill]
+                        span [social-media-icon]
+                            svg
+                                path
+                                g#Shopicon
+                                    path [i-path-fill]
+                                    path [i-path-fill]
+                        span [social-media-icon]
+                            svg
+                                title
+                                path [i-path-fill]
+                        span [social-media-icon]
+                            svg
+                                path [i-path-fill]
+                div [hero-himself]
+                    img [hero-img-light]
+                    img [hero-img-dark]
+            section#about [section]
+                h2
+                section#about-wrapper [mini-section]
+                    p
+                        span [p-clr] [i]
+                        span [link] [i]
+                            span [p-clr]
+                            span [p-clr]
+                    div#languages
+                        h3
+                        div#languages-wrapper
+                            span [language]
+                                span [language-meter]
+                        br
+                        h3
+                        div#special-skills-wrapper
+                            span [language]
+                                span [language-meter]
+                    div#skills
+                        h3
+                        div#skills-wrapper
+                            ul
+                                li [show-skill]
+                                    span [skill-meter]
+                                    span [skill-1]
+                                    span [skill-2]
+                                        span [link]
+            section#timeline [section]
+                h2
+                section#timeline-wrapper [mini-section]
+                    span [v-line]
+                        span [v-line-meter]
+                    div [timeline-event] [hide-event]
+                        h4
+                            span [p-clr]
+                            span [p-clr]
+                        p
+                            span [p-clr] [link]
+                        span [arrow]
+                        span [circle]
+                    div [timeline-event] [hide-event] [timeline-left-event]
+                        h4
+                        p
+                        span [arrow]
+                        span [circle]
+                    div [timeline-event] [hide-event] [timeline-left-event]
+                        h4
+                        p
+                        span [arrow]
+                        span [circle]
+            section#projects [section]
+                h2
+                section#projects-wrapper [mini-section]
+                    div#project-1 [project]
+                        div [project-left]
+                            h4
+                            ul [project-points]
+                                li
+                                li
+                                li
+                            p [scrollable]
+                        div [project-right]
+                            div [project-imgs]
+                            ul
+                                li
+                                li
+                                li
+                    div#projects-btns
+                        button#load-more-projects-btn [btn]
+                        button#hide-projects-btn [btn] [disabled]
+        footer#contact [section]
+            h2
+            section#connect-wrapper [mini-section]
+                div#connect-to-me
+                    h3
+                    div#connect-to-me-wrapper
+                        div#connect-to-me-method
+                            span
+                            span
+                        div#connect-to-me-method
+                            span
+                            span
+                        div#connect-to-me-method
+                            span
+                            span#connect-to-me-method-languages
+                                span [language]
+                                span [language]
+                                span [language]
+                                span [language]
+                                span [language]
+                        div [social-media-icons]
+                            span#icon-linkedin [social-media-icon]
+                                svg
+                                    path [i-path-fill]
+                            span [social-media-icon]
+                                svg
+                                    path [i-path-fill]
+                            span [social-media-icon]
+                                svg
+                                    path
+                                    g#Shopicon
+                                        path [i-path-fill]
+                                        path [i-path-fill]
+                            span [social-media-icon]
+                                svg
+                                    title
+                                    path [i-path-fill]
+                            span [social-media-icon]
+                                svg
+                                    path [i-path-fill]
+            section#contact-wrapper [mini-section]
+                div#contact-me-form
+                    form#contact-form
+                        div [form-element]
+                            label
+                            input#name_input
+                        div [form-element]
+                            label
+                            input#email_input
+                        div [form-element]
+                            label
+                            input#telephone_input
+                        div#rate-my-work [form-element]
+                            span
+                            span
+                                input#c-rate-feedback-1 [c-rate-radio-btn]
+                                    label [c-rate-radio]
+                                        svg [s-star]
+                                            path
+                            span
+                                input#c-rate-feedback-2 [c-rate-radio-btn]
+                                    label [c-rate-radio]
+                                        svg [s-star]
+                                            path
+                            span
+                                input#c-rate-feedback-3 [c-rate-radio-btn]
+                                    label [c-rate-radio]
+                                        svg [s-star]
+                                            path
+                            span
+                                input#c-rate-feedback-4 [c-rate-radio-btn]
+                                label [c-rate-radio]
+                                    svg [s-star]
+                                        path
+                            span
+                                input#c-rate-feedback-5 [c-rate-radio-btn]
+                                label [c-rate-radio]
+                                    svg [s-star]
+                                        path
+                        div#contact-subject [form-element]
+                            span
+                            div#c-sub [form-element-wrapper]
+                                span
+                                    input#c-sub-feedback [c-sub-radio-btn]
+                                    label [c-sub-radio]
+                                span
+                                    input#c-sub-hire [c-sub-radio-btn]
+                                    label [c-sub-radio]
+                                span
+                                    input#c-sub-messege [c-sub-radio-btn]
+                                    label [c-sub-radio]
+                        div [message]
+                            label
+                            textarea#message_input
+                        div [submit]
+                            button#submit-btn [btn]
+                div#feedbacks
+                    h3
+                    div#feedbacks-wrapper [scrollable]
+                        div [feedback]
+                            h4 [feedback-author]
+                            p [scrollable]
+        
