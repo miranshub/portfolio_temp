@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .achievement {
     min-height: 150px;
     min-width: 300px;
@@ -51,4 +52,59 @@
     line-height: 1em;
     padding: .8em 1em;
     font-size: var(--f-size-f3);
+=======
+.achievement {
+    min-height: 150px;
+    min-width: 300px;
+    max-width: 400px;
+    display: inline-block;
+    border: 1px solid gainsboro;
+    padding: 1.5rem 2rem;
+    background-color: var(--cb-clr);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.achievement h4 {
+    /* border: 1px solid red; */
+    line-height: 1em;
+    padding: 0;
+}
+
+.achievement span {
+    /* border: 1px solid red; */
+    font-size: var(--f-size-f3);
+    padding: 0.2rem .3rem;
+    color: var(--btn-f-clr);
+    background-color: var(--btn-b-clr);
+    border: 1px solid var(--border-clr);
+    margin-right: .5em;
+    border-radius: .5em;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.achievement p {
+    font-size: var(--f-size-f2);
+    line-height: 1.2em;
+    margin-top: .8em;
+}
+
+.achv-sec-nav-btns {
+    position: absolute;
+    left: 50%;
+    top: 90vh;
+    transform: translate(-50%, -200%);
+    display: flex;
+    gap: 1rem;
+    /* border: 1px solid red; */
+}
+
+.achv-sec-nav-btn {
+    line-height: 1em;
+    padding: .8em 1em;
+    font-size: var(--f-size-f3);
+>>>>>>> 2e16d0feea62a34ef9b709579cd6abc3ab1d4bc2
 }

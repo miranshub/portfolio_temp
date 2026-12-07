@@ -1,0 +1,2 @@
+I have a web page having section .projects, within that .projects-wrapper, and in every project for demoes I have images using swiper, for larger window .projects-wrapper is display flex, but for smaller window like mobile screens I want to make the .projects-wrapper a swiper horizontal, 
+

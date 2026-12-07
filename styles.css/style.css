@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import url('./001_style.css');
 @import url('./002_style.css');
 @import url('./003_color_font.css');
@@ -11,4 +12,19 @@
 @import url('./0091_achievement.css');
 @import url('./010_contact.css');
 @import url('./9_cursor.css');
+=======
+@import url('./001_style.css');
+@import url('./002_style.css');
+@import url('./003_color_font.css');
+@import url('./004_header.css');
+@import url('./005_hero.css');
+@import url('./006_about.css');
+@import url('./007_timeline.css');
+@import url('./008_projects.css');
+@import url('./0081_project.css');
+/* @import url('./009_achievements.css'); */
+@import url('./0091_achievement.css');
+@import url('./010_contact.css');
+@import url('./9_cursor.css');
+>>>>>>> 2e16d0feea62a34ef9b709579cd6abc3ab1d4bc2
 @import url('./9_background.css');

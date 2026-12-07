@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .hero {
     /* border: 1px solid red; */
     display: flex;
@@ -120,4 +121,128 @@
     .hero-himself {
         width: initial;
     }
+=======
+.hero {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-hero);
+    padding-top: 0;
+}
+
+.hero-intro {
+    /* border: 1px solid red; */
+    font-size: var(--f-size-f0);
+    font-weight: 500;
+    line-height: 1.75em;
+}
+
+#hero-name {
+    font-family: 'PT Serif', 'Times Roman', cursive;
+    font-size: var(--f-size-h1);
+    text-transform: uppercase;
+    font-style: italic;
+    color: transparent;
+    -webkit-text-stroke: 1px var(--p-clr);
+    border-radius: 1rem;
+    padding: 0 .5rem 0 1rem;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#hero-name:hover {
+    color: var(--b-clr);
+    -webkit-text-stroke: 1px var(--b-clr);
+    background-color: var(--p-clr);
+}
+
+.hero-himself {
+    width: 70%;
+    aspect-ratio: 4/5;
+    border-radius: 3rem;
+    position: relative;
+    overflow: visible;
+    /* border: 1px solid red; */
+}
+
+.hero-himself img {
+    position: absolute;
+    width: 100%;
+}
+
+.hero-img-light {
+    display: initial;
+}
+.hero-img-dark {
+    display: none;
+}
+
+.dark .hero-img-light {
+    display: none;
+}
+.dark .hero-img-dark {
+    display: initial;
+}
+
+
+.social-media-icons {
+    margin-top: 2rem;
+    /* border: 1px solid red; */
+    display: flex;
+    gap: var(--f-size-f2);
+    align-items: center;
+}
+
+
+#cv-btn {
+    margin-top: 1rem;
+}
+#cv-btn a {
+    color: var(--f-clr);
+}
+
+
+@media (min-width: 375px) {
+    .hero-himself {
+        width: 75%;
+    }
+}
+@media (min-width: 600px) {
+    .hero-himself {
+        width: 50%;
+    }
+}
+
+@media (min-width: 768px) {
+    .hero {
+        flex-direction: row;
+        padding-top: calc(var(--m-top) + var(--f-size-h2) + 2rem);
+        gap: 5%;
+    }
+
+    .hero-intro {
+        width: 60%;
+    }
+    
+    .hero-himself {
+        width: 45%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        gap: 10%;
+    }
+
+    .hero-intro {
+        width: 450px;
+        /* max-width: 500px; */
+    }
+    
+    .hero-himself {
+        width: initial;
+    }
+>>>>>>> 2e16d0feea62a34ef9b709579cd6abc3ab1d4bc2
 }
