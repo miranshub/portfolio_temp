@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 #achievements {
     overflow-x: hidden;
 }
@@ -38,44 +37,3 @@
 #achievements.grabbing {
   cursor: grabbing;
 }
-=======
-#achievements {
-    overflow-x: hidden;
-}
-
-#achievements-wrapper {
-    /* border: 1px solid green; */
-    min-height: initial;
-    width: max-content;
-    height: 50vh;
-    display: flex;
-    align-items: center;
-    gap: 4rem;
-    /* overflow-x: auto; */
-    flex-wrap: nowrap;
-    left: 50vw;
-    /* white-space: nowrap; */
-    
-    will-change: transform;
-}
-
-.achievement {
-    flex-shrink: 0;
-}
-/* 
-.achv-horizontal {
-    position: fixed;
-    bottom: 1rem;
-    display: inline-block;
-    width: 100%;
-    height: 4px;
-
-    border: 1px solid white;
-    background: linear-gradient(to right, #000, #fff, #000, #fff, #000, #fff, #000, #fff, #000, #fff);
-} */
-
-
-#achievements.grabbing {
-  cursor: grabbing;
-}
->>>>>>> 2e16d0feea62a34ef9b709579cd6abc3ab1d4bc2
